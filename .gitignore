@@ -1,0 +1,26 @@
+# Build output
+.next/
+out/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+coverage/
+
+# Local database (the embedded Postgres)
+.data/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Editors and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local secrets
+.env
+.env.*
+!.env.example

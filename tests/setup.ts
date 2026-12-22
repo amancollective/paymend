@@ -1,0 +1,9 @@
+process.env.DATABASE_URL = "pglite:memory";
+process.env.APP_URL = "http://localhost:3000";
+process.env.STRIPE_SECRET_KEY = "sk_test_placeholder";
+process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY = "pk_test_placeholder";
+process.env.STRIPE_WEBHOOK_SECRET = "whsec_test";
+process.env.EMAIL_PROVIDER = "log";
+process.env.CRON_SECRET = "test-cron-secret";
+process.env.INVITE_CODE = "team-invite-code";
+process.env.VITEST = "true";

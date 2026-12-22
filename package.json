@@ -1,0 +1,66 @@
+{
+  "name": "paymend",
+  "version": "1.0.0",
+  "description": "Failed-payment recovery for SaaS businesses on Stripe, run on your own server.",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/paymend",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/paymend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/paymend/issues"
+  },
+  "keywords": [
+    "stripe",
+    "dunning",
+    "failed-payments",
+    "churn",
+    "subscriptions",
+    "saas",
+    "billing",
+    "self-hosted",
+    "nextjs"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "cron:tick": "tsx scripts/cron-tick.ts",
+    "seed:demo": "tsx scripts/seed-demo.ts",
+    "site": "tsx scripts/site.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/sora": "^5.3.1",
+    "@stripe/stripe-js": "^10.5.0",
+    "bcryptjs": "^3.0.3",
+    "drizzle-orm": "^0.45.4",
+    "next": "^16.5.1",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "stripe": "^23.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "drizzle-kit": "^0.31.11",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

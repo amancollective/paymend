@@ -1,0 +1,11 @@
+# Netlify picks up Next.js automatically (its OpenNext adapter); this file adds the
+# database migration step and the two scheduled jobs in netlify/functions.
+[build]
+  command = "npm run db:migrate && npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"
